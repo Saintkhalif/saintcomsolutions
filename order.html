@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Now - Saintcom Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="assets/images/logo.png" alt="Saintcom Solutions">
+                <span class="logo-text">SAINTCOM</span>
+            </div>
+            
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">Services <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="digital.html">Saintcom Digital</a>
+                        <a href="media.html">Saintcom Media</a>
+                        <a href="techstore.html">Saintcom TechStore</a>
+                    </div>
+                </li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Order Form Section -->
+    <section class="services" style="padding: 120px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Place Your Order</h2>
+                <p>Fill in your details and we'll get back to you shortly</p>
+            </div>
+            
+            <div class="form-container">
+                <form id="order-form">
+                    <div class="form-group">
+                        <label for="customer-name">Full Name *</label>
+                        <input type="text" id="customer-name" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="customer-phone">Phone Number *</label>
+                        <input type="tel" id="customer-phone" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="customer-email">Email Address *</label>
+                        <input type="email" id="customer-email" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="product-select">Select Product</label>
+                        <select id="product-select" class="form-control">
+                            <option value="">-- Choose a product --</option>
+                            <option value="laptop" data-name="High-Performance Laptop" data-description="Powerful laptop with latest processor, ample RAM and storage" data-price="KSh 85,000">High-Performance Laptop - KSh 85,000</option>
+                            <option value="router" data-name="Wi-Fi 6 Router" data-description="High-speed dual-band router with extended coverage" data-price="KSh 12,500">Wi-Fi 6 Router - KSh 12,500</option>
+                            <option value="smartwatch" data-name="Smart Watch" data-description="Feature-rich smartwatch with health monitoring" data-price="KSh 15,000">Smart Watch - KSh 15,000</option>
+                            <option value="headphones" data-name="Wireless Headphones" data-description="Premium noise-cancelling headphones" data-price="KSh 8,500">Wireless Headphones - KSh 8,500</option>
+                            <option value="tablet" data-name="Premium Tablet" data-description="Versatile tablet with high-resolution display" data-price="KSh 45,000">Premium Tablet - KSh 45,000</option>
+                            <option value="camera" data-name="DSLR Camera" data-description="Professional DSLR camera with multiple lenses" data-price="KSh 120,000">DSLR Camera - KSh 120,000</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="custom-quote">
+                            Request a custom quotation
+                        </label>
+                    </div>
+                    
+                    <div id="product-details" style="display: none; background: rgba(42, 198, 255, 0.1); padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                        <h4>Selected Product Details</h4>
+                        <div class="form-group">
+                            <label for="product-name">Product Name</label>
+                            <input type="text" id="product-name" class="form-control" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label for="product-description">Description</label>
+                            <textarea id="product-description" class="form-control" rows="3" readonly></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="product-price">Price</label>
+                            <input type="text" id="product-price" class="form-control" readonly>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="additional-notes">Additional Notes</label>
+                        <textarea id="additional-notes" class="form-control" rows="4" placeholder="Any special requirements or questions..."></textarea>
+                    </div>
+                    
+                    <button type="button" class="btn btn-primary" style="width: 100%;" onclick="sendOrder()">
+                        <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Saintcom Solutions</h3>
+                    <p>Innovative solutions for a digital world. We bring together cutting-edge technology, creative media, and premium tech products.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="digital.html">Saintcom Digital</a></li>
+                        <li><a href="media.html">Saintcom Media</a></li>
+                        <li><a href="techstore.html">Saintcom TechStore</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> 0743830389</li>
+                        <li><i class="fas fa-envelope"></i> saintcomsolutions@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Nachu Plaza, Upperhill, Suite 13D</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Saintcom Solutions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
